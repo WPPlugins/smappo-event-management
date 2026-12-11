@@ -1,0 +1,10 @@
+/* Settings > Smappo Event Management */
+.smappo-event-management-admin .smappo-event-management-card { max-width: 760px; margin: 20px 0; padding: 8px 24px 16px; border: 1px solid #dcdcde; border-radius: 8px; background: #fff; }
+.smappo-event-management-admin .smappo-event-management-card h2 { margin: 16px 0 12px; }
+.smappo-event-management-admin .smappo-event-management-connect label { display: block; margin-bottom: 6px; font-weight: 600; }
+.smappo-event-management-admin .smappo-event-management-connect-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.smappo-event-management-admin .smappo-event-management-connect-row input { font-size: 15px; letter-spacing: .04em; }
+.smappo-event-management-admin .smappo-event-management-status { display: flex; gap: 8px; align-items: center; margin: 0 0 4px; font-size: 14px; font-weight: 600; }
+.smappo-event-management-admin .smappo-event-management-dot { width: 10px; height: 10px; border-radius: 50%; background: #3aa35a; box-shadow: 0 0 0 3px rgba(58, 163, 90, .18); }
+.smappo-event-management-admin .smappo-event-management-card form .button-secondary { margin-top: 12px; }
+.smappo-event-management-admin .smappo-event-management-choices label { display: inline-block; margin-right: 18px; }

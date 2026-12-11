@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "smappo-event-management/events",
+	"title": "Smappo Events",
+	"category": "widgets",
+	"icon": "tickets-alt",
+	"description": "Your upcoming Smappo events, always up to date.",
+	"keywords": [ "smappo", "events", "tickets" ],
+	"textdomain": "smappo-event-management",
+	"attributes": {
+		"layout": { "type": "string", "default": "" },
+		"count": { "type": "number", "default": 0 }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "file:./editor.js",
+	"style": "smappo-event-management"
+}

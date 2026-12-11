@@ -1,0 +1,430 @@
+/* Smappo Event Management: the events on the organizer's site. Fonts come from the theme; the button's colour from the settings. */
+
+.smappo-event-management {
+	--smappo-line: rgba(21, 23, 19, 0.12);
+	--smappo-muted: rgba(21, 23, 19, 0.62);
+	--smappo-few: #d63a24;
+	display: grid;
+	gap: 24px;
+	margin: 1.5em 0;
+	font-family: inherit;
+	color: inherit;
+}
+
+.smappo-event-management--grid {
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.smappo-event-management--list {
+	grid-template-columns: 1fr;
+	gap: 16px;
+}
+
+.smappo-event-card {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	border: 1px solid var(--smappo-line);
+	border-radius: 10px;
+	background: #fff;
+	color: #151713;
+}
+
+.smappo-event-management--list .smappo-event-card {
+	flex-direction: row;
+}
+
+.smappo-event-image {
+	display: block;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	background: #f3f4ee;
+}
+
+.smappo-event-management--list .smappo-event-image {
+	flex: 0 0 min(36%, 300px);
+	aspect-ratio: auto;
+}
+
+.smappo-event-image--empty {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background: var(--smappo-button, #151713);
+	color: var(--smappo-button-text, #fff);
+	text-decoration: none;
+}
+
+.smappo-event-image--empty .smappo-event-day {
+	font-size: 2.6em;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.smappo-event-image--empty .smappo-event-month {
+	font-size: 0.95em;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+.smappo-event-image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.3s ease;
+}
+
+.smappo-event-card:hover .smappo-event-image img {
+	transform: scale(1.03);
+}
+
+.smappo-event-body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: 6px;
+	padding: 18px 18px 18px;
+}
+
+.smappo-event-when {
+	margin: 0;
+	font-size: 0.85em;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	color: var(--smappo-muted);
+}
+
+.smappo-event-title {
+	margin: 0;
+	font-size: 1.25em;
+	line-height: 1.25;
+}
+
+.smappo-event-title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.smappo-event-title a:hover {
+	text-decoration: underline;
+}
+
+.smappo-event-place {
+	margin: 0;
+	font-size: 0.9em;
+	color: var(--smappo-muted);
+}
+
+.smappo-event-foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-top: auto;
+	padding-top: 14px;
+}
+
+.smappo-event-meta {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	margin: 0;
+}
+
+.smappo-event-price {
+	font-weight: 700;
+}
+
+.smappo-event-seats {
+	font-size: 0.85em;
+	color: var(--smappo-muted);
+}
+
+.smappo-event-seats.is-few {
+	font-weight: 700;
+	color: var(--smappo-few, #d63a24);
+}
+
+.smappo-event-management-button,
+.smappo-event-management-button:visited {
+	display: inline-flex;
+	box-sizing: border-box;
+	align-items: center;
+	justify-content: center;
+	min-height: 44px;
+	padding: 10px 20px;
+	border: 0;
+	border-radius: 8px;
+	background: var(--smappo-button, #151713);
+	color: var(--smappo-button-text, #fff);
+	font: inherit;
+	font-size: 0.95em;
+	font-weight: 700;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+	transition: filter 0.15s ease;
+}
+
+.smappo-event-management-button:hover,
+.smappo-event-management-button:focus-visible {
+	color: var(--smappo-button-text, #fff);
+	filter: brightness(1.12);
+}
+
+.smappo-event-management-button:focus-visible {
+	outline: 3px solid var(--smappo-button, #151713);
+	outline-offset: 3px;
+}
+
+.smappo-event-management-button.is-disabled {
+	background: #e6e7e1;
+	color: rgba(21, 23, 19, 0.55);
+	cursor: default;
+	filter: none;
+}
+
+.smappo-event-management-button.is-wide {
+	width: 100%;
+}
+
+.smappo-event-management--empty p,
+.smappo-event-management-notice {
+	padding: 18px;
+	border: 1px dashed rgba(21, 23, 19, 0.25);
+	border-radius: 10px;
+}
+
+/* An event's page */
+
+.smappo-event-page {
+	--smappo-line: rgba(21, 23, 19, 0.12);
+	--smappo-muted: rgba(21, 23, 19, 0.62);
+	--smappo-few: #d63a24;
+	max-width: 1120px;
+	margin: 0 auto;
+}
+
+.smappo-event-page-cover {
+	display: block;
+	width: 100%;
+	max-height: 460px;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+	border-radius: 12px;
+}
+
+.smappo-event-page-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+	gap: 48px;
+	align-items: start;
+	margin-top: 32px;
+}
+
+.smappo-event-page-title {
+	margin: 6px 0 10px;
+	font-size: clamp(2rem, 4vw, 2.8rem);
+	line-height: 1.1;
+}
+
+.smappo-event-page .smappo-event-when {
+	font-size: 0.95em;
+}
+
+.smappo-event-page .smappo-event-place {
+	font-size: 1em;
+}
+
+.smappo-event-secret {
+	margin: 6px 0 0;
+	font-size: 0.9em;
+	font-style: italic;
+	color: var(--smappo-muted);
+}
+
+.smappo-event-description {
+	margin-top: 24px;
+	font-size: 1.05em;
+	line-height: 1.6;
+}
+
+.smappo-event-tickets {
+	position: sticky;
+	top: 24px;
+	padding: 22px;
+	border: 1px solid var(--smappo-line);
+	border-radius: 12px;
+	background: #fff;
+	color: #151713;
+}
+
+.smappo-event-tickets h2 {
+	margin: 0 0 12px;
+	font-size: 1.2em;
+}
+
+.smappo-event-tickets ul {
+	margin: 0 0 16px;
+	padding: 0;
+	list-style: none;
+}
+
+.smappo-event-tickets li {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 0;
+	border-bottom: 1px solid var(--smappo-line);
+}
+
+.smappo-event-tickets li.is-off {
+	color: var(--smappo-muted);
+}
+
+.smappo-event-tickets li small {
+	display: block;
+	font-size: 0.8em;
+}
+
+.smappo-ticket-price {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.smappo-seats-bar {
+	height: 6px;
+	overflow: hidden;
+	border-radius: 3px;
+	background: #ecede6;
+}
+
+.smappo-seats-bar span {
+	display: block;
+	height: 100%;
+	border-radius: 3px;
+	background: var(--smappo-button, #151713);
+}
+
+.smappo-seats-bar.is-few span {
+	background: var(--smappo-few, #d63a24);
+}
+
+.smappo-event-tickets .smappo-event-seats {
+	display: block;
+	margin: 8px 0 16px;
+}
+
+.smappo-event-bar {
+	display: none;
+}
+
+/* The checkout over the site */
+
+html.smappo-event-management-open {
+	overflow: hidden;
+}
+
+.smappo-event-management-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 2147483000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+	background: rgba(21, 23, 19, 0.62);
+	animation: smappo-event-management-fade 0.2s ease;
+}
+
+.smappo-event-management-dialog {
+	width: min(560px, 100%);
+	height: min(820px, 100%);
+	overflow: hidden;
+	border-radius: 14px;
+	background: #fff;
+	box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+.smappo-event-management-dialog iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+@keyframes smappo-event-management-fade {
+	from {
+		opacity: 0;
+	}
+}
+
+@media (max-width: 720px) {
+	.smappo-event-management--list .smappo-event-card {
+		flex-direction: column;
+	}
+
+	.smappo-event-management--list .smappo-event-image {
+		flex-basis: auto;
+		aspect-ratio: 16 / 9;
+	}
+
+	.smappo-event-page-layout {
+		grid-template-columns: 1fr;
+		gap: 28px;
+	}
+
+	.smappo-event-tickets {
+		position: static;
+	}
+
+	.smappo-event-page {
+		padding-bottom: 84px;
+	}
+
+	.smappo-event-bar {
+		position: fixed;
+		right: 0;
+		bottom: 0;
+		left: 0;
+		z-index: 999;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+		border-top: 1px solid var(--smappo-line);
+		background: #fff;
+		color: #151713;
+		box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
+	}
+
+	.smappo-event-management-overlay {
+		padding: 0;
+	}
+
+	.smappo-event-management-dialog {
+		width: 100%;
+		height: 100%;
+		border-radius: 0;
+	}
+}
+
+@media (max-width: 600px) {
+	.smappo-event-management--grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.smappo-event-image img,
+	.smappo-event-management-overlay {
+		transition: none;
+		animation: none;
+	}
+}

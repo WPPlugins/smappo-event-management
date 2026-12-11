@@ -1,0 +1,230 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Smappo Event Management 1.0.0\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: smappo-event-management\n"
+
+msgid "0: as in the settings."
+msgstr "0: wie in den Einstellungen."
+
+msgid "Add the %1$s block to a page, or the shortcode %2$s."
+msgstr "Füge den Block %1$s zu einer Seite hinzu oder den Shortcode %2$s."
+
+msgid "As in the settings"
+msgstr "Wie in den Einstellungen"
+
+msgid "As the site"
+msgstr "Wie die Website"
+
+msgid "Button colour"
+msgstr "Farbe des Buttons"
+
+msgid "Button text"
+msgstr "Text des Buttons"
+
+msgid "Connect"
+msgstr "Verbinden"
+
+msgid "Connect Smappo Event Management in Settings > Smappo Event Management to show your events here."
+msgstr "Verbinde Smappo Event Management unter Einstellungen > Smappo Event Management, um deine Events hier zu zeigen."
+
+msgid "Connected"
+msgstr "Verbunden"
+
+msgid "Connected to the Smappo account of %s."
+msgstr "Mit dem Smappo-Konto von %s verbunden."
+
+msgid "Connected to your Smappo account."
+msgstr "Mit deinem Smappo-Konto verbunden."
+
+msgid "Connected · events updated %s ago"
+msgstr "Verbunden · Events vor %s aktualisiert"
+
+msgid "Connection"
+msgstr "Verbindung"
+
+msgid "Connection code"
+msgstr "Verbindungscode"
+
+msgid "Create a page for each event"
+msgstr "Eine Seite für jedes Event erstellen"
+
+msgid "Disconnect"
+msgstr "Trennen"
+
+msgid "Disconnected. Your events no longer show on this site."
+msgstr "Getrennt. Deine Events erscheinen nicht mehr auf dieser Seite."
+
+msgid "Event pages"
+msgstr "Event-Seiten"
+
+msgid "Events to show"
+msgstr "Anzahl der Events"
+
+msgid "For free events the button says «Register»."
+msgstr "Bei kostenlosen Events steht auf dem Button „Anmelden“."
+
+msgid "Free"
+msgstr "Kostenlos"
+
+msgid "Get your ticket"
+msgstr "Ticket holen"
+
+msgid "Grid"
+msgstr "Raster"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Last seat"
+msgstr "Letzter Platz"
+
+msgid "List"
+msgstr "Liste"
+
+msgid "Look"
+msgstr "Aussehen"
+
+msgid "No upcoming events right now."
+msgstr "Gerade sind keine Events geplant."
+
+msgid "Not on sale"
+msgstr "Nicht im Verkauf"
+
+msgid "On smappo.com"
+msgstr "Auf smappo.com"
+
+msgid "On the page, over your site"
+msgstr "Auf der Seite, über deiner Website"
+
+msgid "Online"
+msgstr "Online"
+
+msgid "Pay what you want"
+msgstr "Zahl, was du willst"
+
+msgid "Purchase"
+msgstr "Kauf"
+
+msgid "Register"
+msgstr "Anmelden"
+
+msgid "Sales closed"
+msgstr "Verkauf beendet"
+
+msgid "Save changes"
+msgstr "Änderungen speichern"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "Show the events"
+msgstr "Events zeigen"
+
+msgid "Smappo Events"
+msgstr "Smappo-Events"
+
+msgid "Smappo account: %s"
+msgstr "Smappo-Konto: %s"
+
+msgid "Smappo event"
+msgstr "Smappo-Event"
+
+msgid "Smappo events"
+msgstr "Smappo-Events"
+
+msgid "Smappo isn't answering right now. Try again in a few minutes."
+msgstr "Smappo antwortet gerade nicht. Versuch es in ein paar Minuten noch einmal."
+
+msgid "Sold out"
+msgstr "Ausverkauft"
+
+msgid "The address comes with your registration."
+msgstr "Die Adresse bekommst du mit deiner Anmeldung."
+
+msgid "The address comes with your ticket."
+msgstr "Die Adresse bekommst du mit deinem Ticket."
+
+msgid "The code no longer works: it was replaced or removed in Smappo. Paste the new code."
+msgstr "Der Code funktioniert nicht mehr: er wurde in Smappo ersetzt oder entfernt. Füge den neuen ein."
+
+msgid "The language of your events on the site and of the window where guests buy."
+msgstr "Die Sprache deiner Events auf der Website und des Fensters, in dem Gäste kaufen."
+
+msgid "The page of an event sold with Smappo."
+msgstr "Die Seite eines Events, das mit Smappo verkauft wird."
+
+msgid "This code doesn't look right. Copy it again from Smappo: Site & Social > WordPress plugin."
+msgstr "Dieser Code sieht nicht richtig aus. Kopiere ihn noch einmal aus Smappo: Website und Social > WordPress-Plugin."
+
+msgid "This code doesn't work. Check it in Smappo: Site & Social > WordPress plugin."
+msgstr "Dieser Code funktioniert nicht. Prüfe ihn in Smappo: Website und Social > WordPress-Plugin."
+
+msgid "This code is already connected to another site. Create a new code in Smappo and paste it here."
+msgstr "Dieser Code ist schon mit einer anderen Seite verbunden. Erstelle in Smappo einen neuen Code und füge ihn hier ein."
+
+msgid "This event is no longer on sale here."
+msgstr "Dieses Event wird hier nicht mehr verkauft."
+
+msgid "Tickets"
+msgstr "Tickets"
+
+msgid "Tickets for %s"
+msgstr "Tickets für %s"
+
+msgid "Too many tries. Wait a few minutes and try again."
+msgstr "Zu viele Versuche. Warte ein paar Minuten und versuch es noch einmal."
+
+msgctxt "URL slug"
+msgid "events"
+msgstr "events"
+
+msgid "Where"
+msgstr "Wo"
+
+msgid "You are not allowed to do this."
+msgstr "Dazu hast du keine Berechtigung."
+
+msgid "You find it in Smappo: Site & Social > WordPress plugin."
+msgstr "Du findest ihn in Smappo: Website und Social > WordPress-Plugin."
+
+msgid "Your Smappo events on your WordPress site: guests buy tickets without leaving the page."
+msgstr "Deine Smappo-Events auf deiner WordPress-Seite: Gäste kaufen Tickets, ohne die Seite zu verlassen."
+
+msgctxt "block description"
+msgid "Your upcoming Smappo events, always up to date."
+msgstr "Deine nächsten Smappo-Events, immer aktuell."
+
+msgctxt "block keyword"
+msgid "events"
+msgstr "Events"
+
+msgctxt "block keyword"
+msgid "tickets"
+msgstr "Tickets"
+
+msgctxt "block title"
+msgid "Smappo Events"
+msgstr "Smappo-Events"
+
+msgid "from %s"
+msgstr "ab %s"
+
+msgid "%d event found."
+msgid_plural "%d events found."
+msgstr[0] "%d Event gefunden."
+msgstr[1] "%d Events gefunden."
+
+msgid "%d seat left"
+msgid_plural "%d seats left"
+msgstr[0] "%d Platz frei"
+msgstr[1] "%d Plätze frei"
+
+msgid "Last %d seat"
+msgid_plural "Last %d seats"
+msgstr[0] "Letzter %d Platz"
+msgstr[1] "Letzte %d Plätze"
